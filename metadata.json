@@ -1,0 +1,6 @@
+{
+  "name": "Rekomendasi Mata Kuliah AI",
+  "description": "Aplikasi rekomendasi mata kuliah berbasis AI Gemini untuk mahasiswa berdasarkan cita-cita dan minat karir dengan Astro & Cloudflare Workers ready architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
